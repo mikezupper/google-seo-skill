@@ -1,14 +1,14 @@
 ---
 name: google-seo-fundamentals
-description: Apply Google's official SEO and generative-AI-search (AEO/GEO) guidance when writing, reviewing, or auditing blog posts, articles, or web pages. Covers crawlability/indexing (robots.txt, sitemaps, JS rendering), site/URL structure and canonicalization, redirects, content quality and helpfulness, title tags and meta descriptions, structured data and rich results, image/video/favicon optimization, ecommerce and international sites, promotion, traffic-drop debugging, Search Console + GA4 usage, and what NOT to bother with (myths and outdated tactics — meta keywords, keyword stuffing, llms.txt, content "chunking"). Use whenever the task involves creating new content intended to rank in Google Search or AI Overviews/AI Mode, auditing existing content/pages for SEO, or diagnosing a search-visibility problem.
+description: Apply Google's official SEO and generative-AI-search (AEO/GEO) guidance when writing, reviewing, or auditing blog posts, articles, or web pages. Covers crawlability/indexing (robots.txt, sitemaps, JS rendering), site/URL structure and canonicalization, redirects, content quality and helpfulness, title tags and meta descriptions, structured data and rich results, image/video/favicon optimization, ecommerce and international sites, promotion, traffic-drop debugging, Search Console + GA4 usage, evaluating SEO vendors/tools, and what NOT to bother with (myths and outdated tactics — meta keywords, keyword stuffing, llms.txt, content "chunking"). Use whenever the task involves creating new content intended to rank in Google Search or AI Overviews/AI Mode, auditing existing content/pages for SEO, or diagnosing a search-visibility problem.
 ---
 
 # Google SEO Fundamentals
 
-This skill packages 22 official Google Search Central documents — the SEO Starter Guide, the
-generative-AI-search (AEO/GEO) guide, and 20 supporting docs on crawling, indexing, appearance,
-specialty site types, and monitoring — into an actionable checklist for writing, reviewing, and
-debugging content. It reflects Google's own stated position, not third-party SEO folklore:
+This skill packages 23 official Google Search Central documents — the SEO Starter Guide, the
+generative-AI-search (AEO/GEO) guide, and 21 supporting docs on crawling, indexing, appearance,
+specialty site types, monitoring, and evaluating SEO help — into an actionable checklist for
+writing, reviewing, and debugging content. It reflects Google's own stated position, not third-party SEO folklore:
 **AEO/GEO is not a separate discipline from SEO.** Google's AI features (AI Overviews, AI Mode)
 are grounded in the same core ranking and quality systems as classic Search via
 retrieval-augmented generation (RAG) and query fan-out. Everything below applies to both.
@@ -114,6 +114,18 @@ target. A few additions specific to how RAG/query-fan-out systems consume pages:
 - When traffic drops, **diagnose before reacting**: distinguish a real ranking/indexing change from a seasonal dip, a tracking bug, a SERP-feature layout change, or a broader industry trend. [debugging-search-traffic-drops.md](references/debugging-search-traffic-drops.md) gives the triage sequence Google recommends — don't jump straight to "Google penalized us."
 - **Search Console and Google Analytics answer different questions and should be cross-referenced, not treated as duplicates** — Search Console shows how Google sees and ranks your site (queries, impressions, indexing status); GA shows what users do after they land. [google-analytics-search-console.md](references/google-analytics-search-console.md) explains why their numbers won't match (different bot-filtering, sampling, and attribution models) and how to link them properly.
 
+## 10. Evaluating SEO help and third-party tools
+
+*(do-i-need-seo.md)*
+
+- Google's own guidance on when hiring an SEO makes sense, what a legitimate one looks like, and
+  the red flags of a bad one (guaranteed #1 rankings, unsolicited "we noticed your site isn't
+  listed" emails, secrecy about what they're changing, asking to be linked to). If a task involves
+  evaluating an SEO vendor, an audit, or a third-party tool's recommendations, check them against
+  [do-i-need-seo.md](references/do-i-need-seo.md) — especially the rule that **no legitimate
+  third-party tool has access to Google's internal ranking data**, which is the same principle
+  behind refusing "internal metrics" claims in the myths table below.
+
 ## Things to explicitly NOT do (per Google, not "just don't bother")
 
 These are myths/wastes of effort called out directly in the source guides — actively push back if asked to do these:
@@ -181,5 +193,6 @@ method). Use these when a task needs more depth than the summaries above.
 | [debugging-search-traffic-drops.md](references/debugging-search-traffic-drops.md) | Triage sequence for diagnosing a search-traffic drop |
 | [google-analytics-search-console.md](references/google-analytics-search-console.md) | Why GA and Search Console numbers differ, and how to use them together |
 | [analyze-social-video-content.md](references/analyze-social-video-content.md) | Discoverability and performance analysis for short-form/social video |
+| [do-i-need-seo.md](references/do-i-need-seo.md) | Whether/when to hire an SEO, how to vet one, red flags of a bad one |
 
 See the [README](README.md) for how these were collected, why, and how this skill is kept current.

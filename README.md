@@ -3,7 +3,7 @@
 <!-- Static badges (work anywhere, no repo required) -->
 ![Skill Format](https://img.shields.io/badge/format-Agent%20Skill%20(SKILL.md)-8A2BE2)
 ![Source](https://img.shields.io/badge/source-Google%20Search%20Central-4285F4?logo=google&logoColor=white)
-![Docs Covered](https://img.shields.io/badge/guides%20covered-22-blue)
+![Docs Covered](https://img.shields.io/badge/guides%20covered-23-blue)
 ![Scope](https://img.shields.io/badge/scope-SEO%20%2B%20AEO%2FGEO-informational)
 ![Verified](https://img.shields.io/badge/last%20verified-2026--07--30-brightgreen)
 ![Maintenance](https://img.shields.io/badge/maintenance-re--check%20quarterly-yellow)
@@ -66,8 +66,8 @@ Google says don't work.
 
 | File | What it is |
 |---|---|
-| [`SKILL.md`](SKILL.md) | The agent skill: an actionable checklist derived from all 22 source guides — crawlability/indexing, URL structure/canonicalization/redirects, content quality, titles/snippets/rich results, images/video, ecommerce/international, promotion, generative-AI-search specifics, monitoring/debugging, a table of myths to actively refuse, a self-review checklist, and a reference index. |
-| [`references/`](references/) | 22 cleaned, verbatim copies of the source Google Search Central docs (see table below). |
+| [`SKILL.md`](SKILL.md) | The agent skill: an actionable checklist derived from all 23 source guides — crawlability/indexing, URL structure/canonicalization/redirects, content quality, titles/snippets/rich results, images/video, ecommerce/international, promotion, generative-AI-search specifics, monitoring/debugging, evaluating SEO help, a table of myths to actively refuse, a self-review checklist, and a reference index. |
+| [`references/`](references/) | 23 cleaned, verbatim copies of the source Google Search Central docs (see table below). |
 | `README.md` | You are here. |
 
 <details>
@@ -97,6 +97,7 @@ Google says don't work.
 | [debugging-search-traffic-drops.md](references/debugging-search-traffic-drops.md) | Debug Search traffic drops |
 | [google-analytics-search-console.md](references/google-analytics-search-console.md) | Google Analytics vs. Search Console |
 | [analyze-social-video-content.md](references/analyze-social-video-content.md) | Analyze social/short-form video content performance |
+| [do-i-need-seo.md](references/do-i-need-seo.md) | Do You Need an SEO? — when/whether to hire one, how to vet one |
 
 </details>
 
@@ -110,7 +111,8 @@ doc was pulled as raw text via `curl`, so the archived wording is Google's own, 
 paraphrase of it.
 
 The initial two docs (`seo-starter-guide`, `ai-optimization-guide`) were fetched **2026-07-30**;
-the remaining 20 were fetched the same day in one batch:
+20 more were fetched the same day in one batch, and `do-i-need-seo` was added shortly after in a
+follow-up pass (also 2026-07-30):
 
 ```bash
 curl -sL "https://developers.google.com/search/docs/fundamentals/seo-starter-guide.md.txt?hl=en"
@@ -135,6 +137,7 @@ curl -sL "https://developers.google.com/search/docs/specialty/international.md.t
 curl -sL "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops.md.txt?hl=en"
 curl -sL "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console.md.txt?hl=en"
 curl -sL "https://developers.google.com/search/docs/monitor-debug/analyze-social-video-content.md.txt?hl=en"
+curl -sL "https://developers.google.com/search/docs/fundamentals/do-i-need-seo.md.txt?hl=en"
 ```
 
 (`?hl=en` pins the English-language export; append `hl=<lang>` for a localized copy if ever
@@ -189,7 +192,7 @@ built for cheap re-verification: **re-run the `curl` commands above and diff aga
 
 | When | What |
 |---|---|
-| **Quarterly** (next due: **~2026-10-30**) | Re-fetch all 22 `.md.txt` sources, diff against `references/`, fold substantive changes into `SKILL.md`, tag a new release. |
+| **Quarterly** (next due: **~2026-10-30**) | Re-fetch all 23 `.md.txt` sources, diff against `references/`, fold substantive changes into `SKILL.md`, tag a new release. |
 | Opportunistic | Google Search Central blog posts announcing new ranking systems, spam policy updates, or new generative-AI-search features. |
 | Opportunistic | Any time a new AI-search surface ships (Google names things like "AI Mode" fairly often) — check whether Search Central has published a dedicated guide worth adding to `references/`. |
 
@@ -210,7 +213,7 @@ built for cheap re-verification: **re-run the `curl` commands above and diff aga
 6. Commit, then **tag the release** (see [Release history](#release-history) for the convention)
    so the badges above reflect a verified point in time, not just the latest commit.
 7. Fastest path: ask your agent to do it —
-   > "Run the update procedure in google-seo-skill/README.md: re-fetch all 22 source guides,
+   > "Run the update procedure in google-seo-skill/README.md: re-fetch all 23 source guides,
    > diff against references/, fold any substantive changes into SKILL.md, bump the
    > last-verified dates, and tag the release."
 
@@ -224,24 +227,37 @@ up-to-date list; a summary as of this writing:
 |---|---|---|
 | `v0.1.0` | 2026-07-30 | Initial release — 2 docs (SEO Starter Guide, generative AI optimization guide) |
 | `v0.2.0` | 2026-07-30 | Expanded to 22 docs — crawling/indexing, appearance/rich-results, redirects/canonicalization, ecommerce/international, monitoring/debugging |
+| `v0.3.0` | 2026-07-30 | Added `do-i-need-seo.md` (23rd doc) and a "Evaluating SEO help and third-party tools" section in `SKILL.md` |
 
 ## Resources
 
 **Primary sources (this skill's content)** — see the [full reference table](#whats-in-this-repo)
-above for all 22; the entry points into Google's docs hierarchy are:
+above for all 23; the entry points into Google's docs hierarchy are:
 - [Search Essentials](https://developers.google.com/search/docs/essentials)
 - [SEO Starter Guide: The Basics](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
 - [Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+- [Do you need an SEO?](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)
 - [Crawling and indexing docs hub](https://developers.google.com/search/docs/crawling-indexing)
 - [Appearance docs hub](https://developers.google.com/search/docs/appearance)
 - [Specialty site docs hub](https://developers.google.com/search/docs/specialty)
 - [Monitor & debug docs hub](https://developers.google.com/search/docs/monitor-debug)
 
-**Candidates for future reference docs** (not yet included — evaluate on the next update pass):
-- [Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
-- [Spam policies](https://developers.google.com/search/docs/essentials/spam-policies)
-- [How Search Works](https://developers.google.com/search/docs/fundamentals/how-search-works)
-- [Evaluating third-party SEO advice](https://developers.google.com/search/docs/fundamentals/third-party-seo)
+**Candidates for future reference docs** (not yet included — evaluate on the next update pass;
+these are the docs most heavily cross-referenced *from within* the 23 already archived here, which
+is why they're the leading candidates for the next expansion):
+- [Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) — referenced from seo-starter-guide, ai-optimization-guide
+- [Spam policies](https://developers.google.com/search/docs/essentials/spam-policies) — referenced from seo-starter-guide, ai-optimization-guide, do-i-need-seo, control-what-you-share
+- [How Search Works](https://developers.google.com/search/docs/fundamentals/how-search-works) — referenced from seo-starter-guide, ai-optimization-guide
+- [Evaluating third-party SEO advice](https://developers.google.com/search/docs/fundamentals/third-party-seo) — referenced from ai-optimization-guide
+- [Search technical requirements](https://developers.google.com/search/docs/essentials/technical) — referenced from ai-optimization-guide
+- [Maintaining your website's SEO over time](https://developers.google.com/search/docs/fundamentals/get-started) — referenced from seo-starter-guide
+- [Technical guide to SEO](https://developers.google.com/search/docs/fundamentals/get-started-developers) — referenced from ai-optimization-guide
+- [Block search indexing with noindex](https://developers.google.com/search/docs/crawling-indexing/block-indexing) — referenced from robots-intro, control-what-you-share
+- [Introduction to structured data](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data) — referenced from seo-starter-guide
+- [Page experience](https://developers.google.com/search/docs/appearance/page-experience) — referenced from ai-optimization-guide
+- [Avoid intrusive interstitials](https://developers.google.com/search/docs/appearance/avoid-intrusive-interstitials) — referenced from seo-starter-guide
+- [Qualify outbound links](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links) — referenced from seo-starter-guide
+- [Get started with Search Console](https://developers.google.com/search/docs/monitor-debug/search-console-start) — referenced from seo-starter-guide
 - The ecommerce and international sub-articles linked from `ecommerce.md` / `international.md` (currently archived only as an index, not mirrored individually)
 - [Google Search Central blog](https://developers.google.com/search/blog) — the canonical place to catch policy/feature changes between update passes
 
