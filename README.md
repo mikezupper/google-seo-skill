@@ -3,11 +3,11 @@
 <!-- Static badges (work anywhere, no repo required) -->
 ![Skill Format](https://img.shields.io/badge/format-Agent%20Skill%20(SKILL.md)-8A2BE2)
 ![Source](https://img.shields.io/badge/source-Google%20Search%20Central-4285F4?logo=google&logoColor=white)
-![Docs Covered](https://img.shields.io/badge/guides%20covered-23-blue)
+![Docs Covered](https://img.shields.io/badge/guides%20covered-26-blue)
 ![Scope](https://img.shields.io/badge/scope-SEO%20%2B%20AEO%2FGEO-informational)
-![Verified](https://img.shields.io/badge/last%20verified-2026--07--30-brightgreen)
+![Verified](https://img.shields.io/badge/last%20verified-2026--12--18-brightgreen)
 ![Maintenance](https://img.shields.io/badge/maintenance-re--check%20quarterly-yellow)
-![No Myths](https://img.shields.io/badge/myths%20debunked-14-critical)
+![No Myths](https://img.shields.io/badge/myths%20debunked-16-critical)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-ff69b4)
 
 <!-- Dynamic GitHub badges -->
@@ -27,8 +27,9 @@ content — instead of the third-party "AEO/GEO hacks" folklore (llms.txt files,
 "chunking", keyword-stuffed titles) that Google explicitly says don't work.
 
 > Every git tag in this repo marks a point where the reference set was re-verified against
-> Google's live docs — see [Keeping this updated](#keeping-this-updated) and
-> [Release history](#release-history).
+> Google's live docs — see [Keeping this updated](#keeping-this-updated),
+> [Release history](#release-history), and the [CHANGELOG](CHANGELOG.md), which records what
+> Google changed and what changed in the skill at every update.
 
 ---
 
@@ -40,7 +41,7 @@ content — instead of the third-party "AEO/GEO hacks" folklore (llms.txt files,
 - [Approach](#approach)
 - [Using the skill](#using-the-skill)
 - [Keeping this updated](#keeping-this-updated)
-- [Release history](#release-history)
+- [Release history](#release-history) · [CHANGELOG](CHANGELOG.md)
 - [Resources](#resources)
 - [License](#license)
 
@@ -66,8 +67,9 @@ Google says don't work.
 
 | File | What it is |
 |---|---|
-| [`SKILL.md`](SKILL.md) | The agent skill: an actionable checklist derived from all 23 source guides — crawlability/indexing, URL structure/canonicalization/redirects, content quality, titles/snippets/rich results, images/video, ecommerce/international, promotion, generative-AI-search specifics, monitoring/debugging, evaluating SEO help, a table of myths to actively refuse, a self-review checklist, and a reference index. |
-| [`references/`](references/) | 23 cleaned, verbatim copies of the source Google Search Central docs (see table below). |
+| [`SKILL.md`](SKILL.md) | The agent skill: an actionable checklist derived from all 26 source guides — crawlability/indexing, URL structure/canonicalization/redirects, content quality, titles/snippets/rich results, images/video, ecommerce/international, promotion, generative-AI-search specifics (including content controls and attribution), monitoring/debugging, evaluating SEO help, a table of myths to actively refuse, a self-review checklist, and a reference index. |
+| [`references/`](references/) | 26 cleaned, verbatim copies of the source Google Search Central docs (see table below). |
+| [`CHANGELOG.md`](CHANGELOG.md) | Per-release record of what changed upstream at Google, what changed in `SKILL.md`, and any corrections — updated on every re-verification pass. |
 | `README.md` | You are here. |
 
 <details>
@@ -77,11 +79,13 @@ Google says don't work.
 |---|---|
 | [seo-starter-guide.md](references/seo-starter-guide.md) | SEO Starter Guide: The Basics |
 | [ai-optimization-guide.md](references/ai-optimization-guide.md) | Optimizing your website for generative AI features on Google Search |
+| [gen-ai-controls.md](references/gen-ai-controls.md) | Control how your content is used for generative AI at Google |
+| [gen-ai-attribution-factuality.md](references/gen-ai-attribution-factuality.md) | Attribution and factuality in Search generative AI features |
 | [essentials.md](references/essentials.md) | Google Search Essentials |
 | [robots-intro.md](references/robots-intro.md) | Introduction to robots.txt |
 | [sitemaps-overview.md](references/sitemaps-overview.md) | Learn about sitemaps |
 | [ask-google-to-recrawl.md](references/ask-google-to-recrawl.md) | Ask Google to recrawl your URLs |
-| [control-what-you-share.md](references/control-what-you-share.md) | Control what you share with Google |
+| [control-what-you-share.md](references/control-what-you-share.md) | Control what you share with Google Search |
 | [consolidate-duplicate-urls.md](references/consolidate-duplicate-urls.md) | Consolidate duplicate URLs |
 | [301-redirects.md](references/301-redirects.md) | 301 redirects and Google Search |
 | [javascript-seo-basics.md](references/javascript-seo-basics.md) | JavaScript SEO basics |
@@ -96,7 +100,8 @@ Google says don't work.
 | [international.md](references/international.md) | International and multilingual site topics (index) |
 | [debugging-search-traffic-drops.md](references/debugging-search-traffic-drops.md) | Debug Search traffic drops |
 | [google-analytics-search-console.md](references/google-analytics-search-console.md) | Google Analytics vs. Search Console |
-| [analyze-social-video-content.md](references/analyze-social-video-content.md) | Analyze social/short-form video content performance |
+| [identify-google-search-traffic.md](references/identify-google-search-traffic.md) | Identify Google Search traffic in your web analytics or server logs |
+| [analyze-social-video-content.md](references/analyze-social-video-content.md) | Analyze your social and video platform content performance in Search Console |
 | [do-i-need-seo.md](references/do-i-need-seo.md) | Do You Need an SEO? — when/whether to hire one, how to vet one |
 
 </details>
@@ -110,9 +115,10 @@ Nothing was fetched through a summarizing tool (no WebFetch-style "read and summ
 doc was pulled as raw text via `curl`, so the archived wording is Google's own, not a model's
 paraphrase of it.
 
-The initial two docs (`seo-starter-guide`, `ai-optimization-guide`) were fetched **2026-07-30**;
-20 more were fetched the same day in one batch, and `do-i-need-seo` was added shortly after in a
-follow-up pass (also 2026-07-30):
+The first 23 docs were fetched **2026-07-30**. On **2026-12-18** all 23 were re-fetched and
+diffed, the ones that had changed (or whose archived copy had drifted from Google's wording — see
+the [CHANGELOG](CHANGELOG.md)) were replaced, and three new docs were added. Each file's `Source:`
+line carries the date its content was last fetched:
 
 ```bash
 curl -sL "https://developers.google.com/search/docs/fundamentals/seo-starter-guide.md.txt?hl=en"
@@ -138,6 +144,9 @@ curl -sL "https://developers.google.com/search/docs/monitor-debug/debugging-sear
 curl -sL "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console.md.txt?hl=en"
 curl -sL "https://developers.google.com/search/docs/monitor-debug/analyze-social-video-content.md.txt?hl=en"
 curl -sL "https://developers.google.com/search/docs/fundamentals/do-i-need-seo.md.txt?hl=en"
+curl -sL "https://developers.google.com/search/docs/fundamentals/gen-ai-controls.md.txt?hl=en"
+curl -sL "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality.md.txt?hl=en"
+curl -sL "https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic.md.txt?hl=en"
 ```
 
 (`?hl=en` pins the English-language export; append `hl=<lang>` for a localized copy if ever
@@ -148,8 +157,10 @@ complete.
 
 The raw exports have a handful of recurring artifacts from Google's HTML→Markdown conversion:
 occasional inline-code spans that got swapped for bare URLs or escaped angle brackets
-(`\<title\>` instead of `` `<title>` ``), and pipe-tables that render with garbled or bogus header
-rows once nested content (sub-headings, admonitions, bullet lists) lands inside a table cell.
+(`\<title\>` instead of `` `<title>` ``), pipe-tables that render with garbled or bogus header
+rows once nested content (sub-headings, admonitions, bullet lists) lands inside a table cell, and —
+new since late 2026 — a duplicated `# <page title> | Google Search Central` heading on the first
+line and a `.md.txt` suffix appended to every internal doc link.
 Those were corrected for readability in `references/` — reformatted into clean lists, with the
 underlying wording, examples, and links preserved verbatim. No content was summarized, condensed,
 or reworded during cleanup; `SKILL.md` is the only layer that distills the source material into
@@ -184,15 +195,17 @@ myths table first.
 ## Keeping this updated
 
 Google revises these guides periodically (new sections, updated policy links, terminology shifts
-as AI Search features evolve) without a changelog dedicated to the docs themselves. This skill is
-built for cheap re-verification: **re-run the `curl` commands above and diff against
-`references/`.**
+as AI Search features evolve). Major revisions are announced on Google's
+[Latest documentation updates](https://developers.google.com/search/updates) page (also available
+as `.md.txt` and as an RSS feed), but smaller edits aren't, so this skill is built for cheap
+re-verification: **re-run the `curl` commands above, diff against `references/`, and cross-check
+the diff against that updates page.** Every pass is written up in [CHANGELOG.md](CHANGELOG.md).
 
 ### Cadence
 
 | When | What |
 |---|---|
-| **Quarterly** (next due: **~2026-10-30**) | Re-fetch all 23 `.md.txt` sources, diff against `references/`, fold substantive changes into `SKILL.md`, tag a new release. |
+| **Quarterly** (next due: **~2027-03-18**) | Re-fetch all 26 `.md.txt` sources, diff against `references/`, fold substantive changes into `SKILL.md`, write the `CHANGELOG.md` entry, tag a new release. |
 | Opportunistic | Google Search Central blog posts announcing new ranking systems, spam policy updates, or new generative-AI-search features. |
 | Opportunistic | Any time a new AI-search surface ships (Google names things like "AI Mode" fairly often) — check whether Search Central has published a dedicated guide worth adding to `references/`. |
 
@@ -200,55 +213,75 @@ built for cheap re-verification: **re-run the `curl` commands above and diff aga
 
 1. Re-fetch all sources using the `curl` list above (or `git log` this README for the exact
    command set at any past point).
-2. Diff each result against the corresponding file in `references/` (only fixing the same class
-   of markdown-conversion artifacts described above — don't paraphrase Google's wording).
-3. If a diff is substantive (not just link/copy tweaks), update the relevant section(s) of
+2. Read Google's [Latest documentation updates](https://developers.google.com/search/updates)
+   page from the last-verified date forward. It tells you which archived docs changed and why,
+   and which new docs exist.
+3. Diff each fetched result against the corresponding file in `references/`. Replace changed
+   files with the fresh copy, fixing only the markdown-conversion artifacts described above —
+   **never paraphrase, condense, or switch Google's "we/our" to third person.** A word-level diff
+   of the cleaned file against the raw export should show formatting differences only.
+4. If a diff is substantive (not just link/copy tweaks), update the relevant section(s) of
    `SKILL.md` — especially the myths table, which is the part most likely to go stale as Google
-   clarifies its position on new "hacks."
-4. Check the [Google Search Central blog](https://developers.google.com/search/blog) for any new
-   fundamentals-tier guide worth adding as a new reference doc (update the table in this README
-   and the reference index in `SKILL.md`).
-5. Bump the "last verified" date in this README's badge and the source-attribution line at the
-   top of each changed `references/*.md` file.
-6. Commit, then **tag the release** (see [Release history](#release-history) for the convention)
+   clarifies its position on new "hacks." Every claim in `SKILL.md` must be traceable to the
+   reference doc(s) named at the top of its section.
+5. Add any new fundamentals-tier guide surfaced by the updates page or the
+   [Google Search Central blog](https://developers.google.com/search/blog) as a new reference doc
+   (update the `curl` list and table in this README, and the reference index in `SKILL.md`).
+6. **Write the [CHANGELOG.md](CHANGELOG.md) entry** for the new version, using the template at
+   the top of that file: what Google changed (per doc, with dates), what changed in `SKILL.md` as
+   a result, any corrections to earlier mistakes, and which docs were checked and found unchanged.
+   If nothing changed upstream, still add an entry saying so — the entry is the proof the pass ran.
+7. Bump the "last verified" date and counts in this README's badges, the cadence table, the
+   footer, and the `Source:` line at the top of each changed `references/*.md` file.
+8. Commit, then **tag the release** (see [Release history](#release-history) for the convention)
    so the badges above reflect a verified point in time, not just the latest commit.
-7. Fastest path: ask your agent to do it —
-   > "Run the update procedure in google-seo-skill/README.md: re-fetch all 23 source guides,
-   > diff against references/, fold any substantive changes into SKILL.md, bump the
+9. Fastest path: ask your agent to do it —
+   > "Run the update procedure in google-seo-skill/README.md: re-fetch all 26 source guides,
+   > check Google's documentation updates page, diff against references/, fold any substantive
+   > changes into SKILL.md, write the CHANGELOG.md entry highlighting what changed, bump the
    > last-verified dates, and tag the release."
 
 ## Release history
 
 Tags mark verified snapshots — a point where the full reference set was confirmed current against
-Google's live docs, not just any commit. Run `git tag -n` in this repo for the authoritative,
-up-to-date list; a summary as of this writing:
+Google's live docs, not just any commit. [CHANGELOG.md](CHANGELOG.md) has the full detail for
+each one (what Google changed, what changed here); `git tag -n` gives the authoritative list. A
+summary as of this writing:
 
 | Tag | Date | Scope |
 |---|---|---|
 | `v0.1.0` | 2026-07-30 | Initial release — 2 docs (SEO Starter Guide, generative AI optimization guide) |
 | `v0.2.0` | 2026-07-30 | Expanded to 22 docs — crawling/indexing, appearance/rich-results, redirects/canonicalization, ecommerce/international, monitoring/debugging |
 | `v0.3.0` | 2026-07-30 | Added `do-i-need-seo.md` (23rd doc) and a "Evaluating SEO help and third-party tools" section in `SKILL.md` |
+| `v0.4.0` | 2026-12-18 | First re-verification pass: 6 docs updated for upstream changes, 3 generative-AI docs added (26 total), 3 reference copies restored to Google's verbatim wording, `SKILL.md` section 8 rewritten and 9 unsupported claims corrected, `CHANGELOG.md` introduced |
 
 ## Resources
 
 **Primary sources (this skill's content)** — see the [full reference table](#whats-in-this-repo)
-above for all 23; the entry points into Google's docs hierarchy are:
+above for all 26; the entry points into Google's docs hierarchy are:
 - [Search Essentials](https://developers.google.com/search/docs/essentials)
 - [SEO Starter Guide: The Basics](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
 - [Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 - [Do you need an SEO?](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)
+- [Control how your content is used for generative AI at Google](https://developers.google.com/search/docs/fundamentals/gen-ai-controls)
+- [Latest documentation updates](https://developers.google.com/search/updates) — Google's own changelog for these docs
 - [Crawling and indexing docs hub](https://developers.google.com/search/docs/crawling-indexing)
 - [Appearance docs hub](https://developers.google.com/search/docs/appearance)
 - [Specialty site docs hub](https://developers.google.com/search/docs/specialty)
 - [Monitor & debug docs hub](https://developers.google.com/search/docs/monitor-debug)
 
 **Candidates for future reference docs** (not yet included — evaluate on the next update pass;
-these are the docs most heavily cross-referenced *from within* the 23 already archived here, which
+these are the docs most heavily cross-referenced *from within* the 26 already archived here, which
 is why they're the leading candidates for the next expansion):
 - [Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) — referenced from seo-starter-guide, ai-optimization-guide
 - [Spam policies](https://developers.google.com/search/docs/essentials/spam-policies) — referenced from seo-starter-guide, ai-optimization-guide, do-i-need-seo, control-what-you-share
 - [How Search Works](https://developers.google.com/search/docs/fundamentals/how-search-works) — referenced from seo-starter-guide, ai-optimization-guide
 - [Evaluating third-party SEO advice](https://developers.google.com/search/docs/fundamentals/third-party-seo) — referenced from ai-optimization-guide
+- [Google Search's guidance on using generative AI content](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content) — referenced from ai-optimization-guide; updated upstream 2026-10-01
+- [Robots meta tag, data-nosnippet, and X-Robots-Tag specifications](https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag) — referenced from control-what-you-share, gen-ai-controls, gen-ai-attribution-factuality
+- [Google-Extended](https://developers.google.com/crawling/docs/google-extended) — referenced from gen-ai-controls
+- [Our principles for ranking results](https://developers.google.com/search/docs/ranking/principles-for-ranking-results) and the rest of the new [ranking section](https://developers.google.com/search/docs/ranking) (added upstream 2026-11-24; the ranking systems guide now lives there)
+- [URL structure best practices](https://developers.google.com/search/docs/crawling-indexing/url-structure) — hyphen-vs-underscore guidance clarified upstream 2026-10-23
 - [Search technical requirements](https://developers.google.com/search/docs/essentials/technical) — referenced from ai-optimization-guide
 - [Maintaining your website's SEO over time](https://developers.google.com/search/docs/fundamentals/get-started) — referenced from seo-starter-guide
 - [Technical guide to SEO](https://developers.google.com/search/docs/fundamentals/get-started-developers) — referenced from ai-optimization-guide
@@ -272,4 +305,4 @@ Text and markup in this repository licensed under [CC BY 4.0](https://creativeco
 
 ---
 
-*Built 2026-07-30 · sources verified against Google Search Central as of that date · re-verify by 2026-10-30.*
+*Built 2026-07-30 · sources last verified against Google Search Central on 2026-12-18 · re-verify by 2027-03-18 · see [CHANGELOG.md](CHANGELOG.md).*

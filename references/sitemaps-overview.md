@@ -1,6 +1,6 @@
 # Learn about sitemaps
 
-> Source: [Learn about sitemaps](https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview) (Google Search Central). Fetched from the `.md.txt` export on 2026-07-30. Content is Google's; this is a cleaned-up copy for offline/agent reference — see the [README](../README.md) for collection method and update cadence.
+> Source: [Learn about sitemaps](https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview) (Google Search Central). Fetched from the `.md.txt` export on 2026-12-18. Content is Google's; this is a cleaned-up copy for offline/agent reference — see the [README](../README.md) for collection method and update cadence.
 
 [Video](https://www.youtube.com/watch?v=JlamLfyFjTA)
 
@@ -33,7 +33,7 @@ of navigation, be that your site's menu or links that you placed on pages. Even 
 can improve the crawling of larger or more complex sites, or more specialized files.
 
 > [!NOTE]
-> A sitemap helps search engines discover URLs on your site, but it doesn't guarantee that all the items in your sitemap will be crawled and indexed. However, in most cases, your site will benefit from having a sitemap.
+> A sitemap helps search engines discover URLs on your site, but it doesn't guarantee that all the items in your sitemap will be crawled and indexed. However, in most cases, your site will benefit from having a sitemap. Also, omitting or removing a URL from your sitemap doesn't prevent Google from crawling or indexing it if Google discovers the URL through links from other web pages. To keep a page out of Google Search, [block indexing with `noindex`](https://developers.google.com/search/docs/crawling-indexing/block-indexing).
 
 **You might need a sitemap if:**
 

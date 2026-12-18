@@ -1,6 +1,6 @@
 # Define a favicon to show in search results
 
-> Source: [Define Website Favicon for Search Results](https://developers.google.com/search/docs/appearance/favicon-in-search) (Google Search Central). Fetched from the `.md.txt` export on 2026-07-30. Content is Google's; this is a cleaned-up copy for offline/agent reference — see the [README](../README.md) for collection method and update cadence.
+> Source: [Define Website Favicon for Search Results](https://developers.google.com/search/docs/appearance/favicon-in-search) (Google Search Central). Fetched from the `.md.txt` export on 2026-12-18. Content is Google's; this is a cleaned-up copy for offline/agent reference — see the [README](../README.md) for collection method and update cadence.
 
 If your site has a
 [favicon](https://www.google.com/search?q=what+is+a+favicon), it
@@ -46,9 +46,9 @@ You must follow these guidelines to be eligible for a favicon in Google Search r
   **Supported** : `https://example.com` (this is a domain-level home page)   
   **Supported** : `https://news.example.com` (this is a subdomain-level home page)   
   **Not supported** : `https://example.com/news` (this is a subdirectory-level home page)
-- Googlebot-Image must be able to crawl the favicon file and Googlebot must be able to crawl the home page; they cannot be [blocked](https://developers.google.com/search/docs/crawling-indexing/control-what-you-share) for crawling.
+- [Googlebot](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers#googlebot) must be able to crawl the home page, follow any redirects from there to the page where the favicon is specified, and [Googlebot-Image](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers#googlebot-image) must be able to crawl the favicon file. These URLs must not be blocked from crawling by a [`robots.txt` file](https://developers.google.com/search/docs/crawling-indexing/control-what-you-share) or by other means.
 - To help people quickly identify your site when they scan through search results, make sure your favicon is visually representative of your website's brand.
-- Your favicon must be a square (1:1 aspect ratio) that's at least 8x8px. While the minimum size requirement is 8x8px, we recommend using a favicon that's larger than 48x48px so that it looks good on various surfaces. Any [valid favicon format](https://en.wikipedia.org/wiki/Favicon#Image_file_format_support) is supported.
+- Your favicon must be a square (1:1 aspect ratio) that's at least 8x8px. While the minimum size requirement is 8x8px, we recommend using a favicon that's larger than 48x48px so that it looks good on various surfaces. Google Search supports the following favicon file formats: BMP, GIF, ICO, PNG, JPEG, PPM, and TIFF.
 - The favicon URL must be stable (don't change the URL frequently).
 - Google won't show any favicon that it deems inappropriate, including pornography or hate symbols (for example, swastikas). If this type of imagery is discovered within a favicon, Google replaces it with a default icon.
 

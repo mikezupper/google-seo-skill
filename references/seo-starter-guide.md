@@ -1,18 +1,18 @@
-# SEO Starter Guide: The Basics
+# Search Engine Optimization (SEO) Starter Guide
 
-> Source: [developers.google.com/search/docs/fundamentals/seo-starter-guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=en) (Google Search Central). Fetched from the `.md.txt` export on 2026-07-30. Content is Google's; this is a cleaned-up copy for offline/agent reference — see the [README](../README.md) for collection method and update cadence.
+> Source: [developers.google.com/search/docs/fundamentals/seo-starter-guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) (Google Search Central). Fetched from the `.md.txt` export on 2026-12-18. Content is Google's; this is a cleaned-up copy for offline/agent reference — see the [README](../README.md) for collection method and update cadence.
 
 When you built your website, you likely created it with your users in mind, trying to make it easy
 for them to find and explore your content. One of those users is a search engine, which helps
-people discover your content. SEO — short for search engine optimization — is about
+people discover your content. SEO—short for search engine optimization—is about
 helping search engines understand your content, and helping users find your site and make a
 decision about whether they should visit your site through a search engine.
 
 The [Search Essentials](https://developers.google.com/search/docs/essentials) outline the most important elements of
 what makes your website eligible to appear on Google Search. While there's no guarantee that any
-particular site will be added to Google's index, sites that follow the Search Essentials are
-more likely to show up in Google's search results. SEO is about taking the next step and
-working on improving your site's presence in Search. This guide will walk you through some
+particular site will be added to Google's index, sites that follow the **Search Essentials are
+more likely to show up in Google's search results** . SEO is about taking the next step and
+**working on improving your site's presence in Search**. This guide will walk you through some
 of the most common and effective improvements you can do on your site.
 
 There are no secrets here that'll automatically rank your site first in Google (sorry!). In fact
@@ -25,7 +25,7 @@ your content.
 Google is a fully automated search engine that uses programs called crawlers to explore the web
 constantly, looking for pages to add to our index. You usually don't need to do anything except
 publish your site on the web. In fact, the vast majority of sites listed in our results are found
-and added automatically as we crawl the web. If you're hungry for more, see the documentation
+and added automatically as we crawl the web. If you're hungry for more, we have documentation
 about how [Google discovers, crawls, and serves web pages](https://developers.google.com/search/docs/fundamentals/how-search-works).
 
 > [!IMPORTANT]
@@ -54,13 +54,13 @@ then come back here.
 Google primarily finds pages through links from other pages it already crawled. In many cases,
 these are other websites that are linking to your pages. Other sites linking to you is something
 that happens naturally over time, and you can also encourage people to discover your content by
-[promoting your site](#promote-your-website).
+[promoting your site](https://developers.google.com/search/docs/fundamentals/seo-starter-guide#promoting).
 
 If you're open to a little technical challenge, you could also
-[submit a sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview) — which is a
+[submit a sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview)—which is a
 file that contains all the URLs on your site that you care about. Some content management systems
 (CMS) may even do this automatically for you. However this isn't required, and you should first
-focus on making sure [people know about your site](#promote-your-website).
+focus on making sure [people know about your site](https://developers.google.com/search/docs/fundamentals/seo-starter-guide#promoting).
 
 ### Check if Google can see your page the same way a user does
 
@@ -81,9 +81,9 @@ To check how Google sees your page, use the [URL Inspection Tool in Search Conso
 
 It might be important for you to opt out your site as a whole or sections of it from appearing in
 search results. For example, you might not want your posts about your new embarrassing haircut to
-show up in search results. Google supports various ways that let you opt out of crawling and
+show up in search results. Google supports various ways that lets you opt out of crawling and
 indexing of your URLs. If you need to block some files, directories, or even your whole site from
-Google Search, check out the guide about
+Google Search, check out our guide about
 [ways to prevent content from appearing in search results](https://developers.google.com/search/docs/crawling-indexing/control-what-you-share#how-to-block-content).
 
 ## Organize your site
@@ -99,22 +99,22 @@ understand your pages as they are right now, regardless of how your site is orga
 Parts of the URL can be displayed in search results as breadcrumbs, so users can also use the URLs
 to understand whether a result will be useful for them.
 
+*An illustration that shows a text result in Google Search with callouts that label specific visible URL visual elements, including the domain and breadcrumb:* [Domain](https://developers.google.com/search/docs/appearance/visual-elements-gallery#domain), [Breadcrumb](https://developers.google.com/search/docs/appearance/visual-elements-gallery#breadcrumb)
+
 Google learns breadcrumbs automatically based on the words in the URL, but you can also influence
 them with [structured data](https://developers.google.com/search/docs/appearance/structured-data/breadcrumb) if you
 like a technical challenge. Try to include words in the URL that may be useful for users; for
 example:
 
-```
-https://www.example.com/pets/cats.html
-```
+`https://www.example.com/pets/cats.html`
 
 A URL that only contains random identifiers is less helpful for users; for example:
 
-```
-https://www.example.com/2/6772756D707920636174
-```
+`https://www.example.com/2/6772756D707920636174`
 
 ### Group topically similar pages in directories
+
+![An illustration of how to group pages in directories](https://developers.google.com/static/search/docs/images/grouping-pages-in-directories.png)
 
 If you have more than a few thousand URLs on your site, how you organize your content may have
 effects on how Google crawls and indexes your site. Specifically, using directories (or folders)
@@ -123,23 +123,22 @@ change.
 
 For example, consider the following URLs:
 
-```
-https://www.example.com/policies/return-policy.html
-https://www.example.com/promotions/new-promos.html
-```
+`https://www.example.com/policies/return-policy.html`
 
-The content in the `policies` directory seldom changes, whereas the content in the
+`https://www.example.com/promotions/new-promos.html`
+
+The content in the `policies` directory seldomly changes, however the content in the
 `promotions` directory likely changes very often. Google can learn this information
 and crawl the different directories at different frequencies. To learn more about search-friendly
-site structures, check out the [guide for ecommerce sites](https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure),
+site structures, check out our [guide for ecommerce sites](https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure),
 for which a good URL structure is more important as they tend to be larger.
 
 ### Reduce duplicate content
 
-Some websites show the same content under different URLs, which is called [duplicate content](https://developers.google.com/search/docs/crawling-indexing/canonicalization).
+Some websites show the same content under different URLs, which is called *[duplicate content](https://developers.google.com/search/docs/crawling-indexing/canonicalization)*.
 Search engines choose a single URL (the *canonical* URL) to show users, per piece of content.
 
-Having duplicate content on your site is not a violation of Google's spam policies, but it can be a bad
+Having duplicate content on your site is not a violation of our spam policies, but it can be a bad
 user experience and search engines might waste crawling resources on URLs that you don't even care
 about. If you're feeling adventurous, it's worth figuring out if you can
 [specify a canonical version](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls)
@@ -154,8 +153,7 @@ might wonder which is the right page, and whether there's a difference between t
 If you have multiple pages that have the same information, try setting up a
 [redirect](https://developers.google.com/search/docs/crawling-indexing/301-redirects) from non-preferred URLs to a
 URL that best represents that information. If you can't redirect, use the
-[`rel="canonical"` link element](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls)
-instead. But again, don't worry too much about this;
+[`rel="canonical"` `link` element](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls) instead. But again, don't worry too much about this;
 search engines can generally figure this out for you on their own most of the time.
 
 ## Make your site interesting and useful
@@ -197,6 +195,7 @@ are through links, making links a crucial resource you need to consider to help 
 discovered by Google and potentially shown in search results. Additionally, links can also add
 value by connecting users (and Google) to another resource that corroborates what you're writing
 about.
+![An illustration that shows how one web page is linking to other relevant resources](https://developers.google.com/static/search/docs/images/link-to-relevant-resources.png)
 
 #### Write good link text
 
@@ -204,6 +203,7 @@ about.
 This text tells users and Google something about the page you're linking to. With
 [appropriate anchor text](https://developers.google.com/search/docs/crawling-indexing/links-crawlable#write-good-anchor-text),
 users and search engines can easily understand what your linked pages contain before they visit.
+![An illustration that shows text part of a link](https://developers.google.com/static/search/docs/images/what-is-link-text.png)
 
 #### Link when you need to
 
@@ -223,10 +223,13 @@ help discourage spammers from abusing your website.
 
 ## Influence how your site looks in Google Search
 
+[Video](https://www.youtube.com/watch?v=IosyvXjQvlw)
+
 A typical Google Search results page consists of a
 [few different visual elements](https://developers.google.com/search/docs/appearance/visual-elements-gallery) that
 you can influence to help users decide whether they should visit your site through those search
-results. Two of the more visually significant elements are the *title link* and the *snippet*.
+results. In this section, we're focusing on the *title link* and the *snippet* because
+these are the more visually significant elements.
 
 ### Influence your title links
 
@@ -236,15 +239,19 @@ link, including the words inside the `<title>` element (also called the title
 text) and other headings on the page. This title text can also be used for the title that's shown
 in browsers and bookmarks.
 
+*An illustration of a text result in Google Search, with a highlighted box around the title link part:* [How to make your own chili oil](https://wikipedia.org/wiki/Chili_oil)
+
 > [!NOTE]
-> **If you use a CMS**, you might not need to do anything technical to your titles, beyond just focusing on writing good titles. Most CMSes can automatically turn the titles you write into a `<title>` element in the HTML.
+> **If you use a CMS** , you might not need to do anything technical to your titles, beyond just focusing on writing good titles. Most CMSes can automatically turn the titles you write into a `<title>` element in the HTML.
+
+![An illustration of how title text looks on a web page, and then how it looks in the HTML](https://developers.google.com/static/search/docs/images/titles-on-page-html.png)
 
 You can influence the title links in Search by writing good titles: a good title is unique to the
 page, clear and concise, and accurately describes the contents of the page. For example, your
 title could include the name of your website or business, other bits of important information like
 the physical location of the business, and maybe some information about what the particular page
-has to offer for users. See the [documentation about title links](https://developers.google.com/search/docs/appearance/title-link)
-for more tips about how to create good titles and how to influence your site's search results'
+has to offer for users. Our [documentation about title links](https://developers.google.com/search/docs/appearance/title-link)
+has more tips about how to create good titles and how to influence your site's search results'
 title links.
 
 ### Control your snippets
@@ -252,11 +259,14 @@ title links.
 Below the title link, a search result typically has a description of the target page to help users
 decide whether they should click the search result. This is called a *snippet*.
 
+*An illustration of a text result in Google Search, with a highlighted box around the snippet part:* Learn how to cook eggs with this complete guide in less
+than 5 minutes. We cover all the methods, including sunny side up, boiled, and poached.
+
 The snippet is sourced from the actual content of the page the search result is linking to, thus
 you have complete control over the words that can be used to generate the snippet. Occasionally
 the snippet may be sourced from the contents of the meta description tag, which is typically a
 succinct, one- or two-sentence summary of the page. A good meta description is short, unique to one
-particular page, and includes the most relevant points of the page. Check out the tips for
+particular page, and includes the most relevant points of the page. Check out our tips for
 [writing good meta descriptions](https://developers.google.com/search/docs/appearance/snippet#meta-descriptions) for
 more inspiration.
 
@@ -319,7 +329,7 @@ in the same subject, and also by search engines. You can do this in many ways:
 One of the [most effective and lasting ways](https://www.nielsen.com/insights/2012/global-trust-in-advertising-and-brand-messages-2/)
 is word of mouth: that is, people familiar with your site tell their friends about it, who in turn
 visit your site. This can take time, and usually you need to invest some time and effort in other
-practices first, such as community engagement. Google for Creators has excellent
+practices first, such as community engagement. Our friends over at Google for Creators have excellent
 resources about [building and engaging your audience](https://creators.google/en-us/content-creation-guides/audience-engagement/).
 
 Putting effort into the offline promotion of your company or site can also be rewarding. For
@@ -331,38 +341,39 @@ As with everything in life, you can overdo promoting your site and actually harm
 fatigued of your promotions, and search engines may perceive some of the practices as
 [manipulation of search results](https://developers.google.com/search/docs/essentials/spam-policies).
 
-## Things Google believes you shouldn't focus on
+## Things we believe you shouldn't focus on
 
 As SEO has evolved, so have the ideas and practices (and at times, misconceptions) related to it.
 What was considered best practice or top priority in the past may no longer be relevant or
 effective due to the way search engines (and the internet) have developed over time.
 
-To help you focus on the things that are actually important when it comes to SEO, Google collected
-some of the most common and prominent topics circulating the internet. In general, the
-message on these topics is that you should do what's best for your business area:
+To help you focus on the things that are actually important when it comes to SEO, we collected
+some of the most common and prominent topics we've seen circulating the internet. In general, our
+message on these topics is that you should do what's best for your business area; we will
+elaborate on a few specific points here:
 
 - **Meta keywords**: Google Search [doesn't use the keywords meta tag](https://developers.google.com/search/blog/2009/09/google-does-not-use-keywords-meta-tag).
 - **Keyword stuffing**: Excessively repeating the same words over and over (even in variations) is tiring for users, and [keyword stuffing is against Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies#keyword-stuffing).
-- **Keywords in the domain name or URL path**: When picking the name of your site, do what's best for your business — users will use this name to find you, so follow general marketing best practices. From a ranking perspective, keywords in the domain (or URL path) alone have hardly any effect beyond appearing in [breadcrumbs](https://developers.google.com/search/docs/appearance/visual-elements-gallery#breadcrumb). The TLD (`.com`, `.guru`, etc.) only matters if you're targeting a specific country's users, and even then it's usually a low-impact signal (e.g. a `.ch` domain makes sense if selling Dutch cheese to Swiss shoppers — see [geotargeting](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites#geotargeting)). Otherwise Google doesn't care which TLD you use.
-- **Minimum or maximum content length**: The length of the content alone doesn't matter for ranking (there's no magical word-count target, minimum or maximum — though you probably want at least one word). Writing naturally and varying your words gives you more chances to show up in Search simply because you're using more keywords.
-- **Subdomains versus subdirectories**: Do whatever makes sense for your business. It might be easier to manage the site with subdirectories, or it might make sense to partition topics into subdomains, depending on your site's topic or industry.
-- **PageRank**: While [PageRank](https://developers.google.com/search/docs/appearance/ranking-systems-guide#link-analysis) uses links and is one of the fundamental algorithms at Google, there's much more to Google Search than just links — PageRank is just one of many ranking signals.
-- **Duplicate content "penalty"**: If you have content accessible under multiple URLs, it's fine — don't fret about it. It's inefficient, but it won't cause a manual action. ([Copying others' content, however, is a different story.](https://developers.google.com/search/docs/essentials/spam-policies#scraped-content))
-- **Number and order of headings**: Having headings in semantic order is fantastic for screen readers, but from Google Search's perspective it doesn't matter if they're out of order. The web in general is not valid HTML, so Google Search can rarely depend on semantic meaning hidden in the HTML specification. There's no magical, ideal number of headings a page should have — but if you think it's too much, it probably is.
+- **Keywords in the domain name or URL path**: When picking the name of your site, do what's best for your business. Users will use this name to find you, so we recommend following general marketing best practices. From a ranking perspective, the keywords in the name of the domain (or URL path) alone have hardly any effect beyond appearing in [breadcrumbs](https://developers.google.com/search/docs/appearance/visual-elements-gallery#breadcrumb). And while still on the topic of domain names: the TLD (the domain name ending like ".com" or ".guru") only matters if you're targeting a specific country's users, and even then it's usually a low impact signal. For example, if you're trying to sell Dutch cheese to people searching from Switzerland, it makes some sense (both from business and [SEO point of view](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites#geotargeting)) to use a .ch domain name. Otherwise Google Search doesn't care which TLD you're using (whether it's a .com or .org or .asia).
+- **Minimum or maximum content length**: The length of the content alone doesn't matter for ranking purposes (there's no magical word count target, minimum or maximum, though you probably want to have at least one word). If you are varying the words (writing naturally to not be repetitive), you have more chances to show up in Search simply because you are using more keywords.
+- **Subdomains versus subdirectories**: From a business point of view, do whatever makes sense for your business. For example, it might be easier to manage the site if it's segmented by subdirectories, but other times it might make sense to partition topics into subdomains, depending on your site's topic or industry.
+- **PageRank**: While [PageRank](https://developers.google.com/search/docs/ranking/ranking-systems-guide#link-analysis) uses links and is one of the fundamental algorithms at Google, there's much more to Google Search than just links. We have many ranking signals, and PageRank is just one of those.
+- **Duplicate content "penalty"**: If you have some content that's accessible under multiple URLs, it's fine; don't fret about it. It's inefficient, but it's not something that will cause a manual action. [Copying others' content, however, is a different story.](https://developers.google.com/search/docs/essentials/spam-policies#scraped-content)
+- **Number and order of headings**: Having your headings in semantic order is fantastic for screen readers, but from Google Search perspective, it doesn't matter if you're using them out of order. The web in general is not valid HTML, so Google Search can rarely depend on semantic meanings hidden in the HTML specification. There's also no magical, ideal amount of headings a given page should have. However, if you think it's too much, then it probably is.
 - **Thinking E-E-A-T is a ranking factor**: [No, it's not.](https://developers.google.com/search/docs/fundamentals/creating-helpful-content#eat)
 
 ## Next steps
 
-- **Get started with Search Console**: Setting up a Search Console account helps you monitor and optimize how your website performs on Google Search. Learn how to [set up your account and what reports to check out first](https://developers.google.com/search/docs/monitor-debug/search-console-start).
-- **Maintain your website's SEO over time**: Learn more about [managing your site's presence in the long term](https://developers.google.com/search/docs/fundamentals/get-started), including more in-depth SEO tasks and scenarios, such as preparing for a site move, or managing a multi-lingual site.
-- **Enhance how your site looks in Google Search results**: Valid [structured data](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data) on your pages also makes your pages eligible for many special features in Google Search results, including review stars, carousels, and more. Explore the [gallery of search result types](https://developers.google.com/search/docs/appearance/structured-data/search-gallery) that your page can be eligible for.
+- **Get started with Search Console** : Setting up a Search Console account helps you monitor and optimize how your website performs on Google Search. Learn how to [set up your account and what reports to check out first](https://developers.google.com/search/docs/monitor-debug/search-console-start).
+- **Maintain your website's SEO over time** : Learn more about [managing your site's presence in the long term](https://developers.google.com/search/docs/fundamentals/get-started), including more in-depth SEO tasks and scenarios, such as preparing for a site move, or managing a multi-lingual site.
+- **Enhance how your site looks in Google Search results** : Valid [structured data](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data) on your pages also makes your pages eligible for many special features in Google Search results, including review stars, carousels, and more. Explore the [gallery of search result types](https://developers.google.com/search/docs/appearance/structured-data/search-gallery) that your page can be eligible for.
 
 ### Stay informed and ask questions
 
 As you embark on your SEO journey, here are some resources that can help you stay on top of
-changes and new resources Google publishes:
+changes and new resources we publish:
 
-- [Google Search Central blog](https://developers.google.com/search/blog): the latest information from the Google Search Central blog — updates to Google Search, new Search Console features, and much more.
-- Google Search Central on [LinkedIn](https://www.linkedin.com/showcase/googlesearchcentral/) and [X (Twitter)](https://twitter.com/googlesearchc): updates on Google Search and resources to help you make a great site.
-- [Google Search Central Help Forum](https://support.google.com/webmasters/community): post questions about your site's SEO issues and find tips from the product forum for website owners, including [Product Experts](https://productexperts.withgoogle.com/) and occasionally Googlers.
-- [Google Search Central YouTube Channel](https://www.youtube.com/c/GoogleSearchCentral): hundreds of helpful videos created for website owners.
+- [Google Search Central blog](https://developers.google.com/search/blog): Get the latest information from our Google Search Central blog. You can find information about updates to Google Search, new Search Console features, and much more.
+- Google Search Central on [LinkedIn](https://www.linkedin.com/showcase/googlesearchcentral/) and [X (Twitter)](https://twitter.com/googlesearchc): Follow us for updates on Google Search and resources to help you make a great site.
+- [Google Search Central Help Forum](https://support.google.com/webmasters/community): Post questions about your site's SEO issues and find tips to create high quality sites from the product forum for website owners. There are many experienced contributors in the forum, including [Product Experts](https://productexperts.withgoogle.com/) and occasionally Googlers.
+- [Google Search Central YouTube Channel](https://www.youtube.com/c/GoogleSearchCentral): Watch hundreds of helpful videos created for website owners.
